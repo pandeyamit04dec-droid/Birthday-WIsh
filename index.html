@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2a1730">
+<title>For Tyagi Ji | A Little Birthday Scrapbook</title>
+<style>
+:root{--night:#24142b;--navy:#301b38;--lav:#e8b9dc;--pink:#ffd0e5;--rose:#f4a9c8;--gold:#ffe4b8;--white:#fff8fc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--white);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#69415f 0%,#321e3b 42%,#1b1226 100%);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(1px 1px at 10% 20%,#fff 99%,transparent),radial-gradient(1px 1px at 80% 30%,#fff 99%,transparent),radial-gradient(2px 2px at 50% 70%,#fff 99%,transparent),radial-gradient(1px 1px at 25% 85%,#fff 99%,transparent),radial-gradient(1px 1px at 90% 90%,#fff 99%,transparent);background-size:230px 210px}
+main{position:relative;max-width:900px;margin:auto;padding:28px 18px 70px}
+.hero{min-height:86vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 8px}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--gold)}
+h1{font-size:clamp(42px,9vw,78px);font-weight:normal;line-height:1.03;margin:22px 0 14px;color:#fff}
+h1 span{color:var(--pink);font-style:italic}
+.subtitle{font-size:clamp(17px,3.5vw,21px);line-height:1.7;color:#e6e0f6;max-width:600px}
+button{font:inherit;cursor:pointer}
+.primary{border:1px solid #e7c9ec;background:linear-gradient(135deg,#ffd4e7,#f3aeca);color:#3a1d35;padding:14px 25px;border-radius:999px;font: bold 14px Arial,sans-serif;letter-spacing:.4px;box-shadow:0 8px 30px #0004;transition:.2s}
+.primary:hover{transform:translateY(-2px);box-shadow:0 12px 34px #0006}
+.sparkle{font-size:26px;margin-bottom:16px}
+.section{padding:45px 0 20px;text-align:center}
+h2{font-size:clamp(29px,6vw,43px);font-weight:normal;margin:10px 0;color:#fff}
+.intro{color:#d8d3eb;line-height:1.7;max-width:600px;margin:0 auto 26px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:26px auto;max-width:760px}
+.note{min-height:126px;border:1px solid #ffffff2b;border-radius:17px;background:linear-gradient(145deg,#ffffff13,#ffffff08);color:var(--white);padding:17px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;transition:.22s;backdrop-filter:blur(5px)}
+.note:hover{transform:translateY(-4px);border-color:#f6cce6;background:#ffffff1d}
+.note .num{font:11px Arial,sans-serif;letter-spacing:2px;color:var(--gold)}
+.note .hint{font-size:17px;color:var(--pink)}
+.note.opened{background:linear-gradient(145deg,#4b416e,#292b53);border-color:#e8c6ed}
+.note.opened .hint{color:var(--gold)}
+.counter{font:12px Arial,sans-serif;color:#d4cbe9;letter-spacing:1px;margin-top:12px}
+.letter{max-width:680px;margin:24px auto 0;text-align:left;padding:27px 25px;border:1px solid #ffffff30;border-radius:20px;background:#ffffff0d;line-height:1.85;color:#f4edf9;font-size:17px}
+.letter p{margin:0 0 14px}
+.signature{color:var(--pink);font-style:italic;font-size:21px}
+.final{text-align:center;padding:65px 10px 20px}
+.final .big{font-size:clamp(28px,6vw,45px);color:var(--pink);line-height:1.3}
+.hidden{display:none}
+.reveal{animation:fade .5s ease}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.modal{position:fixed;inset:0;background:#1a0d1bdc;display:none;align-items:center;justify-content:center;padding:20px;z-index:5}
+.modal.show{display:flex}
+.modalbox{max-width:430px;width:100%;padding:32px 25px;border-radius:22px;text-align:center;background:linear-gradient(145deg,#68415f,#321e3b);border:1px solid #eac9e6;box-shadow:0 20px 70px #0009}
+.modalbox .label{font:11px Arial,sans-serif;letter-spacing:3px;color:var(--gold)}
+.modalbox h3{font-size:29px;font-weight:normal;color:var(--pink);margin:15px 0}
+.modalbox p{font-size:19px;line-height:1.65;color:#fff8ff}
+.close{margin-top:15px;border:1px solid #ffffff66;background:transparent;color:white;padding:10px 22px;border-radius:30px}
+footer{text-align:center;color:#bcb5d2;font:11px Arial,sans-serif;letter-spacing:1px;margin-top:45px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.note{min-height:115px;padding:14px 8px}.hero{min-height:82vh}.letter{padding:22px 19px;font-size:16px}}
+
+/* Birthday scrapbook additions */
+.hero{position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:#f6b6d533;filter:blur(42px);z-index:-1}
+.hero-photo-wrap{width:clamp(150px,28vw,215px);height:clamp(175px,31vw,245px);padding:7px;background:linear-gradient(145deg,#ffe1ee,#e9a9cb,#fff0f6);border-radius:48% 48% 24px 24px;box-shadow:0 18px 55px #13091c88;margin:0 auto 24px;transform:rotate(-2deg)}
+.hero-photo{width:100%;height:100%;object-fit:cover;object-position:center 35%;border-radius:inherit;display:block}
+.photo-gallery{padding:48px 0 26px;text-align:center}
+.photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:820px;margin:28px auto 0}
+.photo-card{margin:0;padding:9px 9px 15px;border:1px solid #ffd7e955;border-radius:18px;background:linear-gradient(145deg,#fff2f51c,#ffffff0a);box-shadow:0 12px 30px #10081755;transform:rotate(var(--tilt,0deg));transition:transform .25s,box-shadow .25s}
+.photo-card:nth-child(odd){--tilt:-1.3deg}.photo-card:nth-child(even){--tilt:1.2deg}
+.photo-card:hover{transform:translateY(-5px) rotate(0);box-shadow:0 18px 36px #10081777}
+.photo-card img{width:100%;height:245px;object-fit:cover;border-radius:12px;display:block;background:#55334e}
+.photo-card figcaption{padding:11px 4px 0;color:#ffe0ec;font-size:15px;font-style:italic}
+.photo-note{color:#f3dce9;font-size:15px;line-height:1.7;max-width:580px;margin:0 auto}
+.eyebrow{color:#ffe0bd}
+h2{color:#fff4fa}
+.intro{color:#f0ddea}
+.note{border-color:#ffd7e944;background:linear-gradient(145deg,#ffd8e51d,#ffffff0a)}
+.note:hover{border-color:#ffc1dc;background:#ffe4f21f}
+.note.opened{background:linear-gradient(145deg,#784a6a,#442c50);border-color:#ffd0e5}
+.letter{border-color:#ffd4e744;background:#ffd8e50e;color:#fff2f8}
+.signature{color:#ffc2dd}
+.final .big{color:#ffd0e5}
+footer{color:#e6c6d8}
+@media(max-width:650px){.photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.photo-card img{height:220px}}
+@media(max-width:390px){.photo-card img{height:185px}.photo-card figcaption{font-size:13px}}
+
+</style>
+</head>
+<body>
+<main>
+  <section class="hero" id="home">
+    <div class="sparkle">✦ ✧ ✦</div>
+    <div class="hero-photo-wrap"><img class="hero-photo" src="assets/welcome-portrait.webp" alt="A smiling portrait of Tyagi ji"></div>
+    <div class="eyebrow">A little something, made just for you</div>
+    <h1>Hey, <span>Tyagi ji</span> ♡</h1>
+    <p class="subtitle">23 years of you. And here are 23 little reminders of how lovely it is to know you.</p>
+    <button class="primary" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">Take a little trip through your memories ✨</button>
+    <p class="counter">MADE WITH A LITTLE CODE & A LOT OF WARMTH</p>
+  </section>
+
+
+  <section class="photo-gallery" id="memories">
+    <div class="eyebrow">A little album of smiles</div>
+    <h2>Little moments, lovely memories ♡</h2>
+    <p class="photo-note">A few snapshots to make this little corner feel a bit more like you. Every picture, its own kind of smile. 🌷</p>
+    <div class="photo-grid">
+      <figure class="photo-card"><img src="assets/welcome-portrait.webp" alt="Tyagi ji smiling in a soft green top" loading="lazy"><figcaption>A smile to remember ♡</figcaption></figure>
+      <figure class="photo-card"><img src="assets/sitting-portrait.webp" alt="Tyagi ji in a floral purple top" loading="lazy"><figcaption>Simply lovely 🌸</figcaption></figure>
+      <figure class="photo-card"><img src="assets/little-moments.webp" alt="A collage of happy moments with a little one" loading="lazy"><figcaption>Little bundles of joy 🧸</figcaption></figure>
+      <figure class="photo-card"><img src="assets/closeup-portrait.webp" alt="A close-up portrait of Tyagi ji" loading="lazy"><figcaption>Quietly beautiful ✨</figcaption></figure>
+      <figure class="photo-card"><img src="assets/mountain-memory.webp" alt="Tyagi ji enjoying a mountain view" loading="lazy"><figcaption>Where the heart feels free 🏔️</figcaption></figure>
+      <figure class="photo-card"><img src="assets/pink-selfie.webp" alt="Tyagi ji smiling in a pink top" loading="lazy"><figcaption>One more happy little moment 💗</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section" id="notes">
+    <div class="eyebrow">A note for every year</div>
+    <h2>23 little notes for you 💌</h2>
+    <p class="intro">Tap any card to open it. No rush — take your time and collect all 23 little smiles.</p>
+    <div class="grid" id="noteGrid"></div>
+    <div class="counter" id="progress">0 of 23 notes opened</div>
+  </section>
+
+  <section class="section">
+    <div class="eyebrow">A few words from Pandey ji</div>
+    <h2>One little letter ♡</h2>
+    <div class="letter">
+      <p>Tyagi ji,</p>
+      <p>Some people come into our lives so naturally that we don't realise when their presence becomes special. You are one of those people for me.</p>
+      <p>Thank you for the kindness, the conversations, the laughter, the encouragement and for being the person you are. I hope life gives you countless reasons to feel proud of yourself.</p>
+      <p>May this new chapter bring you closer to every dream you're working towards. May you find success without losing your softness, confidence without losing your calm, and happiness in even the smallest moments.</p>
+      <p>And yes, the Delhi tour, all the pending plans and the future celebrations are still on the list. We have to make those memories someday! 😊</p>
+      <p>Keep growing, keep smiling and always take care of yourself. You deserve good things — not just today, but every day.</p>
+      <p class="signature">With lots of good wishes,<br>Pandey ji ❤️</p>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="sparkle">🌙 ✨ 🌷</div>
+    <p class="eyebrow">A final birthday wish</p>
+    <div class="big">Happy 23rd Birthday,<br>Tyagi ji! ❤️</div>
+    <p class="subtitle">May your days be kind, your dreams be big, and your heart always find reasons to smile.</p>
+    <button class="primary" onclick="showFinal()">One last surprise 🎂</button>
+    <div id="finalReveal" class="hidden reveal" style="margin-top:26px">
+      <div class="hero-photo-wrap"><img class="hero-photo" src="assets/pink-selfie.webp" alt="A final smiling photo of Tyagi ji"></div>
+      <p class="intro">Here's to 23, to everything you've overcome, and to all the beautiful things still waiting for you. Keep shining, always. 🫶</p>
+    </div>
+  </section>
+  <footer>CRAFTED ESPECIALLY FOR TYAGI JI · FROM PANDEY JI WITH WARMTH</footer>
+</main>
+
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modalbox">
+    <div class="label" id="modalLabel">NOTE 01 OF 23</div>
+    <h3 id="modalTitle">A little reminder</h3>
+    <p id="modalText"></p>
+    <button class="close" onclick="closeModal()">Keep this smile ♡</button>
+  </div>
+</div>
+<script>
+const notes = [
+["Your presence","Some people make ordinary conversations feel special. You are one of them."],
+["Your kindness","Never underestimate how much your thoughtful words and little gestures mean to people."],
+["Your smile","I hope life gives you a thousand reasons to smile, even on the most ordinary days."],
+["Your strength","You have your own way of facing things. I hope you always recognise how strong you are."],
+["Your dreams","May every sincere effort take you one step closer to the future you imagine."],
+["Your heart","Stay kind, stay genuine, and never feel that you need to become someone else to shine."],
+["Your laughter","May you laugh loudly, freely and often. The world needs more of that."],
+["Your courage","On difficult days, remember how far you have already come."],
+["Your calm","May you find peace in the middle of busy days and clarity whenever life feels confusing."],
+["Your journey","Your journey is yours alone. Take your time; beautiful things don't need to be rushed."],
+["Little victories","I hope you celebrate every small win, not just the big milestones."],
+["Big ambitions","Dream fearlessly, work sincerely, and never make your goals smaller for anyone."],
+["Good people","May you always be surrounded by people who respect your heart and cheer for your growth."],
+["New beginnings","May this year open doors you didn't even know you were waiting for."],
+["Self-belief","On days when confidence feels far away, remember that you are capable of more than you think."],
+["Mauj masti","May there always be time for good food, spontaneous plans, travelling and lots of laughter."],
+["Our conversations","Thank you for all the random talks and little moments that became lovely memories."],
+["Pandey ji's promise","The Delhi tour is still pending. One day, we are definitely ticking it off! 😄"],
+["Your success","I hope you achieve everything you are working so patiently and honestly for."],
+["Your happiness","May your happiness never depend only on achievements. You deserve joy along the way too."],
+["Your peace","May you have the courage to let go of what weighs you down and hold on to what makes you grow."],
+["Your 23rd chapter","May 23 be full of new experiences, meaningful memories and beautiful surprises."],
+["Just because","No special reason needed: I'm genuinely glad to know you. Keep being wonderfully you. ❤️"]
+];
+const grid=document.getElementById('noteGrid');
+notes.forEach((n,i)=>{
+ const b=document.createElement('button'); b.className='note'; b.innerHTML=`<span class="num">NOTE ${String(i+1).padStart(2,'0')}</span><span class="hint">✧ Open me ✧</span>`;
+ b.addEventListener('click',()=>{b.classList.add('opened');b.querySelector('.hint').textContent='♡ Opened ♡';document.getElementById('modalLabel').textContent=`NOTE ${String(i+1).padStart(2,'0')} OF 23`;document.getElementById('modalTitle').textContent=n[0];document.getElementById('modalText').textContent=n[1];document.getElementById('modal').classList.add('show');document.getElementById('progress').textContent=`${document.querySelectorAll('.note.opened').length} of 23 notes opened`;});
+ grid.appendChild(b);
+});
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function showFinal(){document.getElementById('finalReveal').classList.remove('hidden');document.getElementById('finalReveal').scrollIntoView({behavior:'smooth',block:'center'})}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+</script>
+</body>
+</html>
